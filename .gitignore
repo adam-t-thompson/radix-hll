@@ -1,0 +1,8 @@
+# local ignores - adam-t-thompson
+.obsidian/workspace.json
+.DS_Store
+dist/
+.env.local
+.direnv/
+.vscode/
+tmp/
